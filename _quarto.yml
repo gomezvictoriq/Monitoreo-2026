@@ -17,7 +17,7 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Página de inicio
+        text: Introducción
       - href: pestana1.qmd
         text: Relevamiento de datos
       - href: pestana2.qmd
@@ -31,7 +31,7 @@ website:
       - href: pestana6.qmd
         text: Modelado con índices espectrales
       - href: pestana7.qmd
-        text: Aplicación Transformada de Furier a unaa serie temporal
+        text: Aplicación Transformada de Furier a una serie temporal
         
 
 brand: _brand.yml
@@ -39,5 +39,7 @@ brand: _brand.yml
 format:
   html:
     toc: true
+    toc-depth: 3      # Muestra títulos (#), subsecciones (##) y sub-subsecciones (###)
+    toc-expand: true  # Mantiene todas las subsecciones siempre desplegadas y visibles
 
 

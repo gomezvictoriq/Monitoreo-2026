@@ -45,9 +45,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d385e82cc8fc98bd69993604ac8118d4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-1977b6584acc90a4237ecb3ca471f918.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-d385e82cc8fc98bd69993604ac8118d4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9f68a44db03c4d533cbd96f6e0ddd45e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-e84218457f45032b9e5932a7969ba6e5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-9f68a44db03c4d533cbd96f6e0ddd45e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,7 +102,7 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Página de inicio</span></a>
+<span class="menu-text">Introducción</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./pestana1.html"> 
@@ -130,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./pestana7.html"> 
-<span class="menu-text">Aplicación Transformada de Furier a unaa serie temporal</span></a>
+<span class="menu-text">Aplicación Transformada de Furier a una serie temporal</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -143,18 +143,12 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <nav id="TOC" role="doc-toc" class="toc-active">
+    <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="99">
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
-  <li><a href="#análisis-píxel-a-píxel" id="toc-análisis-píxel-a-píxel" class="nav-link active" data-scroll-target="#análisis-píxel-a-píxel"><span class="header-section-number">1</span> Análisis píxel a píxel</a>
-  <ul class="collapse">
-  <li><a href="#defino-zona-de-interés" id="toc-defino-zona-de-interés" class="nav-link" data-scroll-target="#defino-zona-de-interés"><span class="header-section-number">1.1</span> Defino zona de interés</a></li>
-  <li><a href="#selección-de-bandas-de-interés-de-sentinel-2" id="toc-selección-de-bandas-de-interés-de-sentinel-2" class="nav-link" data-scroll-target="#selección-de-bandas-de-interés-de-sentinel-2"><span class="header-section-number">1.2</span> Selección de bandas de interés de Sentinel-2</a></li>
-  <li><a href="#descarga-de-imágenes-desde-google-earth-engine" id="toc-descarga-de-imágenes-desde-google-earth-engine" class="nav-link" data-scroll-target="#descarga-de-imágenes-desde-google-earth-engine"><span class="header-section-number">1.3</span> Descarga de imágenes desde Google Earth Engine</a></li>
-  <li><a href="#estimación-de-la-turbidez-para-cada-fecha" id="toc-estimación-de-la-turbidez-para-cada-fecha" class="nav-link" data-scroll-target="#estimación-de-la-turbidez-para-cada-fecha"><span class="header-section-number">1.4</span> Estimación de la turbidez para cada fecha</a></li>
-  <li><a href="#mapas-sobre-la-región-de-interés" id="toc-mapas-sobre-la-región-de-interés" class="nav-link" data-scroll-target="#mapas-sobre-la-región-de-interés"><span class="header-section-number">1.5</span> Mapas sobre la región de interés</a></li>
-  </ul></li>
+  <li><a href="#introducción" id="toc-introducción" class="nav-link active" data-scroll-target="#introducción"><span class="header-section-number">1</span> Introducción</a></li>
+  <li><a href="#teledetección" id="toc-teledetección" class="nav-link" data-scroll-target="#teledetección"><span class="header-section-number">2</span> Teledetección</a></li>
   </ul>
 </nav>
 </nav>
@@ -193,7 +187,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Fecha de publicación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">17 de noviembre de 2026</p>
+      <p class="date">23 de noviembre de 2026</p>
     </div>
   </div>
   
@@ -217,127 +211,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="análisis-píxel-a-píxel" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> Análisis píxel a píxel</h1>
-<section id="defino-zona-de-interés" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="defino-zona-de-interés"><span class="header-section-number">1.1</span> Defino zona de interés</h2>
-<p>Para este el análisis pixel a pixel se define una región de interés de aproximadamente 2000 m x 2000 m, centrado en la coordenada -58.86940982429709, -27.482608080715305. Dicha región se escuentra alejada de las costas de las provincia de Chaco y Corrientes, con el objetivo de evitar zonas de arena y baja profundidad duante las temporadas de bajante del río Paraná, con esto tenemos más probabilidad de tener la mayor cantidad de píxeles de agua disponibles por cada fecha.</p>
-<p><strong>Región de interés</strong></p>
-<iframe src="Output\Análisis pixel a pixel\mapa_area_de_interes.html" width="100%" height="500px" style="border: none;">
-</iframe>
+<section id="introducción" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Introducción</h1>
+<p>Proximamente…</p>
 </section>
-<section id="selección-de-bandas-de-interés-de-sentinel-2" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="selección-de-bandas-de-interés-de-sentinel-2"><span class="header-section-number">1.2</span> Selección de bandas de interés de Sentinel-2</h2>
-<p>Se procede a la descarga de imágenes satelitales, el raster de cada fecha incluye las siguientes bandas <strong>B01, B02, B03, B04, B05, B06, B07, B08, B8A, B09, B11, B12</strong> y la banda de clasificación de pixel <strong>“SCL”</strong></p>
-<p>A continuación se detallan la información que puede contener SCL, para clasificar cada pixel.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Valor</th>
-<th>Descripción</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td>Saturada o defectuosa</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td>Píxeles de área oscura</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td>Sombras de nubes</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td>Vegetación</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td>Suelos desnudos</td>
-</tr>
-<tr class="even">
-<td>6</td>
-<td>Agua</td>
-</tr>
-<tr class="odd">
-<td>7</td>
-<td>Baja probabilidad de nubes / nubes sin clasificar</td>
-</tr>
-<tr class="even">
-<td>8</td>
-<td>Probabilidad media de nubes</td>
-</tr>
-<tr class="odd">
-<td>9</td>
-<td>Probabilidad alta de nubes</td>
-</tr>
-<tr class="even">
-<td>10</td>
-<td>Cirro</td>
-</tr>
-<tr class="odd">
-<td>11</td>
-<td>Nieve o hielo</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="descarga-de-imágenes-desde-google-earth-engine" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="descarga-de-imágenes-desde-google-earth-engine"><span class="header-section-number">1.3</span> Descarga de imágenes desde Google Earth Engine</h2>
-<p>Se usó la banda SCL como criterio para la descarga de las imágenes, si por lo menos el 70% de los píxles de la zona de interés son de agua (es decir SCL=6) se procede a la descarga, de lo contrario se descarta la descarga de esa fecha.</p>
-<p>Se realiza la búsqueda para todo el año 2025.</p>
-<p>En total se descargaron 45 imágenes que cumplieron con esta condición, se realizó la revisión de cada de ella.</p>
-<p>Finalmente quedaron 17 imágenes que fueron seleccionadas para su procesamiento. El resto fué descartada, ya sea porque contenian muchas nubes o tenían mucho ruido.</p>
-</section>
-<section id="estimación-de-la-turbidez-para-cada-fecha" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="estimación-de-la-turbidez-para-cada-fecha"><span class="header-section-number">1.4</span> Estimación de la turbidez para cada fecha</h2>
-<p>A las imágenes seleccionadas se le aplicó un modelo de estimación de turbidez, filtrando los pixeles que no sean agua con la ayuda de la banda SCL.</p>
-</section>
-<section id="mapas-sobre-la-región-de-interés" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="mapas-sobre-la-región-de-interés"><span class="header-section-number">1.5</span> Mapas sobre la región de interés</h2>
-<p><strong>Mapa de pendiente</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="Output\Análisis pixel a pixel\Mapas png\PENDIENTE.png" class="img-fluid figure-img" style="width:80.0%"></p>
-<figcaption>Mapa pendiente</figcaption>
-</figure>
-</div>
-<p>Para el año 2025, se observa que la turbidez aumentó en promedio 2 NTU hacia el lado de la costa correntina y disminuyó 38 NTU en las proximidades la costa chaqueña.</p>
-<p><strong>Mapa de máximos</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="Output\Análisis pixel a pixel\Mapas png\MAXIMOS.png" class="img-fluid figure-img" style="width:80.0%"></p>
-<figcaption>Mapa máximos</figcaption>
-</figure>
-</div>
-<p><strong>Mapa de mínimos</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="Output\Análisis pixel a pixel\Mapas png\MINIMOS.png" class="img-fluid figure-img" style="width:80.0%"></p>
-<figcaption>Mapa mínimos</figcaption>
-</figure>
-</div>
-<p><strong>Índice MENSI</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="Output\Análisis pixel a pixel\Mapas png\MENSI.png" class="img-fluid figure-img" style="width:80.0%"></p>
-<figcaption>Mapa MENSI</figcaption>
-</figure>
-</div>
-<p>El cálculo del índice MENSI para el análisis píxel a píxel se estructuró en dos etapas secuenciales:</p>
-<ul>
-<li><p>1 - Normalización Espacial (por fecha individual): Para cada fecha individual, se calculó el valor promedio de turbidez de todo el cuerpo de agua . Posteriormente, cada píxel de esa misma fecha se dividió por dicho promedio.</p></li>
-<li><p>2 - Integración Temporal: Finalmente, para cada píxel individual, se sumaron sus valores relativos de todas las fechas y el resultado se dividió por el número total de imágenes analizadas.</p></li>
-</ul>
-<p>Si el valor del pixel es mayor que el promedio, el valor del índice MENSI será mayor que 1.</p>
-<p>Si el valor del píxel es menor que el promedio, MENSI será menor que 1.</p>
-<p>Si el índice es un buen indicador de las condiciones de calidad del agua. Las áreas con valores de índice menores que 1 tienen mejores condiciones de calidad.</p>
+<section id="teledetección" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Teledetección</h1>
+<p>Próximamente….</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
