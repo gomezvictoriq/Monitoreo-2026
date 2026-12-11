@@ -33,7 +33,7 @@ Conexión con Google Earth Engine
 import ee
 
 try:
-    # Configuramos el método para que lea tus credenciales locales guardadas
+
     ee.Initialize(project='gistaq-2026')
     print("Conexión exitosa.")
 except Exception as e:
@@ -74,7 +74,7 @@ Seleccionamos la colección de Landsat-8
 ```{python}
 #| code-fold: true
 
-# Trabajo con la colección TOA y filtro por el POI de prueba y tango de fecha, seleccionamos la imágen más despejada
+# Trabajo con la colección TOA y filtro por el POI de prueba y rango de fecha, seleccionamos la imágen más despejada
 
 dataset = (ee.ImageCollection('LANDSAT/LC08/C02/T1_TOA')
            .filterDate('2017-01-01', '2017-12-31')
@@ -84,7 +84,7 @@ dataset = (ee.ImageCollection('LANDSAT/LC08/C02/T1_TOA')
            .first())                   # <--- Toma SOLO la primera (la más limpia)
 ```
 
-Vizualizacion en el mapa
+Vizualización en el mapa
 
 ```{python}
 #| code-fold: true
@@ -92,8 +92,8 @@ Vizualizacion en el mapa
 #| eval: false
 import ee
 import geemap
+# Inicializamos con el proyecto
 
-# Inicializa usando tu ID de proyecto de Google Cloud
 ee.Initialize(project='gistaq-2026')
 
 true_color = dataset.select(['B4', 'B3', 'B2'])
