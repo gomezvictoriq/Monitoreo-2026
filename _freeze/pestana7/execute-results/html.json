@@ -1,0 +1,12 @@
+{
+  "hash": "dbc017b7730376d8b8411894519b5611",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Aplicación Transformada de Furier a unaa serie temporal\"\n\nbrand: _brand.yml\nfreeze: auto\n\nformat: \n  html:\n    number-sections: true\n    toc: true\n    toc-width: \"18%\"\n    toc-location: left\n    embed-resources: false\n    crossrefs-hover: false\n    lang: es\n    bibliography: bibliografia/bibliografia.bib\n    csl: bibliografia/ieee.csl\n    page-layout: full\n    theme: \n      - default\n      - brand\n---     \n\n# Análisis de serie temporal de turbidez, aplicación transformada de Fourier\n\nLa transformada de Fourier aplicada a una serie temporal permite pasar del dominio del tiempo (valores medidos a lo largo de los días, meses o segundos) al dominio de la frecuencia, desarmando la señal en una suma de ondas sinusoidales simples de distintas amplitudes y fases\n\n::: {#0addc710 .cell message='false' execution_count=1}\n\n::: {.cell-output .cell-output-display}\n![](pestana7_files/figure-html/cell-2-output-1.png){width=1142 height=758}\n:::\n:::\n\n\n# Análisis de serie temporal de conductividad, aplicación transformada de Fourier\n\n::: {#a43f1f98 .cell message='false' execution_count=2}\n\n::: {.cell-output .cell-output-display}\n![](pestana7_files/figure-html/cell-3-output-1.png){width=1142 height=758}\n:::\n:::\n\n\n# Análisis de serie temporal de ph, aplicación transformada de Fourier\n\n::: {#b33f56d4 .cell message='false' execution_count=3}\n\n::: {.cell-output .cell-output-display}\n![](pestana7_files/figure-html/cell-4-output-1.png){width=1143 height=758}\n:::\n:::\n\n\n",
+    "supporting": [
+      "pestana7_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

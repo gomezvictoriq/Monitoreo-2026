@@ -4,7 +4,7 @@
     "href": "pestana7.html",
     "title": "Aplicación Transformada de Furier a unaa serie temporal",
     "section": "",
-    "text": "1 Proximamente…"
+    "text": "1 Análisis de serie temporal de turbidez, aplicación transformada de Fourier\nLa transformada de Fourier aplicada a una serie temporal permite pasar del dominio del tiempo (valores medidos a lo largo de los días, meses o segundos) al dominio de la frecuencia, desarmando la señal en una suma de ondas sinusoidales simples de distintas amplitudes y fases\n\n\n\n\n\n\n\n\n\n\n\n2 Análisis de serie temporal de conductividad, aplicación transformada de Fourier\n\n\n\n\n\n\n\n\n\n\n\n3 Análisis de serie temporal de ph, aplicación transformada de Fourier"
   },
   {
     "objectID": "pestana5.html",
@@ -277,28 +277,28 @@
     "href": "pestana6.html#modelo-lineal-con-wri",
     "title": "Modelado con índices espectrales",
     "section": "9.1 Modelo lineal con WRI",
-    "text": "9.1 Modelo lineal con WRI\nUtiliza el índice WRI y una transformación mediante logaritmo natural para estimar turbidez.\n\n\n\n\n\n\n\n\n\n\\(\\displaystyle \\ln(\\text{turbidez}) = -12.3721 \\cdot WRI + 2.9531\\)"
+    "text": "9.1 Modelo lineal con WRI\nUtiliza el índice WRI y una transformación mediante logaritmo natural para estimar turbidez.\n\n\n\n\n\n\n\n\n\n\\(\\displaystyle \\ln(\\text{turbidez}) = -12.3700 \\cdot WRI + 2.9548\\)"
   },
   {
     "objectID": "pestana6.html#modelo-lineal-con-ndti",
     "href": "pestana6.html#modelo-lineal-con-ndti",
     "title": "Modelado con índices espectrales",
     "section": "9.2 Modelo lineal con NDTI",
-    "text": "9.2 Modelo lineal con NDTI\n\n\n\n\n\n\n\n\n\n\\(\\displaystyle \\ln(\\text{turbidez}) = 17.9709 \\cdot NDTI + 2.9818\\)"
+    "text": "9.2 Modelo lineal con NDTI\n\n\n\n\n\n\n\n\n\n\\(\\displaystyle \\ln(\\text{turbidez}) = 17.9908 \\cdot NDTI + 2.9811\\)"
   },
   {
     "objectID": "pestana6.html#modelo-lineal-con-cociente-de-bandas-rojoverde",
     "href": "pestana6.html#modelo-lineal-con-cociente-de-bandas-rojoverde",
     "title": "Modelado con índices espectrales",
     "section": "9.3 Modelo lineal con cociente de bandas ROJO/VERDE",
-    "text": "9.3 Modelo lineal con cociente de bandas ROJO/VERDE\n\n\n\n\n\n\n\n\n\n\\(\\displaystyle \\ln(\\text{turbidez}) = 8.6919 \\cdot ROJO/VERDE + -5.7533\\)"
+    "text": "9.3 Modelo lineal con cociente de bandas ROJO/VERDE\n\n\n\n\n\n\n\n\n\n\\(\\displaystyle \\ln(\\text{turbidez}) = 8.6455 \\cdot ROJO/VERDE + -5.7058\\)"
   },
   {
     "objectID": "pestana6.html#mapas",
     "href": "pestana6.html#mapas",
     "title": "Modelado con índices espectrales",
     "section": "9.4 Mapas",
-    "text": "9.4 Mapas\n\n\n--- MODELO LINEAL CARGADO ---\nEcuación: ln(Turbidez) = -12.3721 * WRI + 2.9531\nSe encontraron 8 archivos .tif para procesar"
+    "text": "9.4 Mapas\n\n\n--- MODELO LINEAL CARGADO ---\nEcuación: ln(Turbidez) = -12.3700 * WRI + 2.9548\nSe encontraron 8 archivos .tif para procesar"
   },
   {
     "objectID": "pestana6.html#serie-temporal-de-turbidez-quiebres-en-tendencia-y-estacionalidad",
