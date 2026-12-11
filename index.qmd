@@ -9,7 +9,6 @@ format:
   html:
     number-sections: true
     toc: true
-    toc-title: Tabla de contenidos
     toc-width: "18%"
     toc-location: left
     embed-resources: false
